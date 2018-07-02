@@ -3,7 +3,8 @@
 # Installation
 1. Install [SageMath](https://doc.sagemath.org/html/en/installation/)
 2. Install python modules
-    - Line profiler: `sage -pip install "line_profiler"`
+    - Line profiler: `sudo -H sage -pip install "line_profiler"`
+    - igraph: `sudo -H sage -pip install python-igraph`
 2. Compile [CoxIter](https://rgugliel.github.io/CoxIter) into a binary `./CoxIter/coxiter`.
 
 # Usage
