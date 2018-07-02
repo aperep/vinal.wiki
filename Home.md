@@ -1,4 +1,4 @@
-**DRAFT**
+**This is a DRAFT version**
 
 # Installation
 1. Install [SageMath](https://doc.sagemath.org/html/en/installation/)
